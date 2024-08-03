@@ -1,0 +1,1 @@
+Check out our [documentation website](https://docs.mythmc.ovh/banco).
